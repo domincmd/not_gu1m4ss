@@ -1,0 +1,4 @@
+o que fazer:
+ - aprender floating point ==> negocio dificil do cacete depois eu vejo isso
+ - terminar de montar a ALU praquele projeto la
+ - qual eh a diferenca de twos compliment pra ones compliment mesmo?
