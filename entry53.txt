@@ -1,0 +1,2 @@
+ - fazer um cli em go pra testar meu wpm
+ - meudeus nunca mais quero trabalhar com go na minha vida

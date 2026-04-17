@@ -1,0 +1,5 @@
+implementar algoritmo que verifica a diferenca entre letras eh usado pro autocorrect
+
+mto interesasnte isso
+
+tentar implementar em c depois
